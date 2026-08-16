@@ -5,8 +5,8 @@
 This project investigates the viability of using machine learning to detect **pre-failure warning states** in mud pump sensor data before prolonged failure events occur. 
 
 Formulated as a highly imbalanced, time-dependent predictive maintenance classification task, the project aims to distinguish between:
-*   **Class 0:** Normal operation (98.7% of observations)[cite: 1].
-*   **Class 1:** Pre-failure warning (1.3% of observations)[cite: 1].
+*   **Class 0:** Normal operation (98.7% of observations).
+*   **Class 1:** Pre-failure warning (1.3% of observations).
 
 Crucially, this project employs chronological, event-aware cross-validation to prevent data leakage. The current baseline experiments reveal that separating the 6-hour warning window from normal operation is a remarkably difficult task using the existing sensor schema, establishing a strong foundation for future physically-informed feature engineering.
 
@@ -18,9 +18,9 @@ The primary research question is: **Can machine learning models reliably detect 
 
 To answer this, the project systematically evaluates:
 1. The predictive signal of rolling sensor variables regarding upcoming failure episodes.
-2. The ranking capabilities of classical ML models (Logistic Regression, Random Forest, XGBoost, Decision Tree) on rare events[cite: 2].
-3. The effectiveness of synthetic oversampling (SMOTE) for class balancing[cite: 2].
-4. The temporal generalization of models across chronological development folds and a final holdout set[cite: 2].
+2. The ranking capabilities of classical ML models (Logistic Regression, Random Forest, XGBoost, Decision Tree) on rare events.
+3. The effectiveness of synthetic oversampling (SMOTE) for class balancing.
+4. The temporal generalization of models across chronological development folds and a final holdout set.
 
 ---
 
@@ -106,7 +106,7 @@ Rather than applying increasingly complex algorithms, future work should focus o
 - [ ] **Warning Horizon Sensitivity:** Experiment with 1h, 3h, 12h, and 24h warning horizons to find where the predictive signal is strongest.
 - [ ] **Failure Duration Sensitivity:** Test >12h or >48h STOP thresholds to validate the labeling assumption.
 - [ ] **Sensor Trajectory Analysis:** Plot physical sensor behavior (speed, pressure, temp) in the -24h to +24h window surrounding actual failures to guide physically-informed feature engineering.
-- [ ] **External Validation:** Standardize the feature schema to test the finalized methodology on the reserved Mud Pump B dataset (5,993 observations)[cite: 1].
+- [ ] **External Validation:** Standardize the feature schema to test the finalized methodology on the reserved Mud Pump B dataset (5,993 observations).
 
 ---
 
