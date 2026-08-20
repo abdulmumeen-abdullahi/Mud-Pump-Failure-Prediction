@@ -102,11 +102,11 @@ Based on current evidence, **there is no production-ready model yet.** The task 
 Rather than applying increasingly complex algorithms, future work should focus on experimental design and feature engineering:
 
 - [ ] **Event-Level Evaluation:** Shift from row-level recall to event-level recall (e.g., "How many independent failure events were flagged at least once?").
-- [ ] **Validation-Only Threshold Optimization:** Select classification thresholds based solely on validation folds targeting specific operational cost functions, never the holdout set.
+- [ ] **Validation-Only Threshold Optimisation:** Select classification thresholds based solely on validation folds targeting specific operational cost functions, never the holdout set.
 - [ ] **Warning Horizon Sensitivity:** Experiment with 1h, 3h, 12h, and 24h warning horizons to find where the predictive signal is strongest.
 - [ ] **Failure Duration Sensitivity:** Test >12h or >48h STOP thresholds to validate the labeling assumption.
-- [ ] **Sensor Trajectory Analysis:** Plot physical sensor behavior (speed, pressure, temp) in the -24h to +24h window surrounding actual failures to guide physically-informed feature engineering.
-- [ ] **External Validation:** Standardize the feature schema to test the finalized methodology on the reserved Mud Pump B dataset (5,993 observations).
+- [ ] **Sensor Trajectory Analysis:** Plot physical sensor behaviour (speed, pressure, temp) in the -24h to +24h window surrounding actual failures to guide physically-informed feature engineering.
+- [ ] **External Validation:** Standardise the feature schema to test the finalised methodology on the reserved Mud Pump B dataset (5,993 observations).
 
 ---
 
@@ -128,3 +128,5 @@ mudPump_ml_ws/
 │   └── ordinary_baseline_xgb_model.pkl
 │
 └── README.md
+│
+└── requirements.txt
